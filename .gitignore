@@ -1,0 +1,27 @@
+# ============================================
+# ComputerShop Project – .gitignore
+# ============================================
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# PHP
+*.log
+error_log
+
+# Database credentials – DO NOT commit real credentials
+# website/include/connect.php   <-- rename to connect.sample.php if needed
+
+# Product images uploaded via admin panel
+# The seed images (from Computerlogs_populate.sql) ARE tracked.
+# Any NEW images uploaded through the admin panel are ignored here.
+website/product_images/*.tmp
+website/product_images/*_upload_*
